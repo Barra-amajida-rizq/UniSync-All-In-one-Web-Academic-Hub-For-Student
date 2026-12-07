@@ -2,14 +2,66 @@
     max-width:1200px;
     height:100vh;
     margin: 0 auto;
-    padding: 15rem 20px;
+    padding: 7rem 15px;
     max-width: 1200px;
     color: #ffff;
 }
 
 .highlightText {
-    font-weight: 500;
+    display: inline-block;
+    font-weight: 700;
+    padding: 6px 16px;
     margin-bottom: 1rem;
-    font-size: 25px;
+    font-size: 15px;
+    color: #6b46c1;
+    background-color: #ffff;
+    border-radius: 20px;
 }
 
+.slogan {
+    color: #0a0a0a;
+    font-size: 3rem;
+    font-weight: bold;
+}
+.slogan .purpleText {
+    color: #6b46c1;
+    line-height: 1.2;
+}
+
+.subtittle {
+    color: #ffff;
+    font-size: 1.25rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.buttonContainer {
+    display: flex;
+    gap: 1rem;
+}
+
+.buttonContainer .getStartedButton {
+    padding: 14px 20px;
+    border-radius: 8px;
+    background-color: #6b46c1;
+    color: #ffff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+}
+
+.buttonContainer .getStartedButton:hover {
+    transform: scale(1.05);
+    background-color: #5a3ea1;
+}
+
+.buttonContainer .lihatFitur {
+    padding: 14px 20px;
+    border-radius: 8px;
+    border: 1px solid #6b46c1;
+    background-color: #ffff;
+    color: #6b46c1;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+}

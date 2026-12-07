@@ -5,18 +5,18 @@ export default function FrameHero() {
     return (
         <div className={styles.main}>
             <div className={styles.highlightText}>
-                <p>Aplikasi manajemen tugas <br  />untuk mahasiswa.</p>
+                <p>Aplikasi manajemen tugas untuk mahasiswa.</p>
             </div>
             <div className={styles.slogan}>
                 <h1>Kuliah Teratur,</h1>
-                <h1>tugas nggak numpuk.</h1>
+                <h1 className={styles.purpleText}>tugas nggak <br/> numpuk.</h1>
             </div>
-            <div className="subtittle">
-                <p>Prioritaskan tugas, ringkas materi dengan AI, dan pantau jadwal kuliahmu dalam satu aplikasi.</p>
+            <div className={styles.subtittle}>
+                <p>Prioritaskan tugas, ringkas materi dengan AI, dan pantau jadwal <br/> kuliahmu dalam satu aplikasi.</p>
             </div>
-            <div className="button-container">
-                <Link href="/get-started" className="get-started-button">Mulai Gratis</Link>
-                <Link href="/features" className="learn-more-button">Lihat Fitur</Link>
+            <div className={styles.buttonContainer}>
+                <Link href="/get-started" className={styles.getStartedButton}>Mulai Gratis</Link>
+                <Link href="/features" className={styles.lihatFitur}>Lihat Fitur</Link>
             </div>
         </div>
     );
