@@ -1,0 +1,8 @@
+.heroContainer {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #6B46C1;
+    background-image:
+        radial-gradient(ellipse 70% 62% at 50% 100%, #ffffff 0%, rgba(255, 255, 255, 0.9) 28%, rgba(179, 165, 216, 0) 75%),
+        linear-gradient(180deg, #6B46C1 0%, #B3A4D8 75%, #FFF 100%);
+}
